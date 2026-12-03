@@ -49,4 +49,4 @@ last_updated: "2026-11-27"
 
 新方案替代旧方案后，同步清理被取代的代码、配置、文档、数据结构及其专用测试；兼容保留要有现实需求。
 
-提交信息用 Conventional Commits，只写标题，不加 `Co-Authored-By` 之类的署名行。
+提交信息用 Conventional Commits，只写标题，不加 `Co-Authored-By` 之类的署名行。仓库根目录有 `CHANGELOG.md` 时，用户看得到的改动在同一个提交里往 `## [Unreleased]` 记一条，写给用户看；什么时候发版由我决定，发版步骤见仓库自己的发版文档。
