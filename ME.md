@@ -1,7 +1,7 @@
 ---
 title: "ME — 关于我的人生与个人上下文"
 version: "2.0"
-last_updated: "2026-12-07"
+last_updated: "2026-12-12"
 language: "zh-CN"
 ---
 
