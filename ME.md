@@ -1,7 +1,7 @@
 ---
 title: "ME — 关于我的人生与个人上下文"
 version: "2.0"
-last_updated: "2026-12-12"
+last_updated: "2026-12-14"
 language: "zh-CN"
 ---
 
@@ -40,7 +40,7 @@ language: "zh-CN"
 - [coding.md](me/experience/coding.md)：命令行和三台服务器，C# 和《软件构造基础》，用 AI 写代码的三次变化。
 - [whudays.md](me/experience/whudays.md)：武汉大学动漫协会，从演音部长到社长，晚会职责的重新划分、文档交接与管理反思；相关原始资料在 [WHUDAYS-HQ](https://github.com/WHUDAYS/WHUDAYS-HQ)。
 - [openwhu.md](me/experience/openwhu.md)：从给 OpenWHU 交课程资料到当上 Owner。
-- [internships.md](me/experience/internships.md)：网易云音乐、哔哩哔哩「花生」、字节跳动 ModelHub。
+- [internships.md](me/experience/internships.md)：网易云音乐、哔哩哔哩「花生」、字节跳动 Seed MaaS（原 ModelHub）。
 - [orisumi.md](me/experience/orisumi.md)：Orisumi 从记录电脑活动到数字化整个人，还有这份 ME.md 的由来。
 
 其他：
