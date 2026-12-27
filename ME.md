@@ -1,7 +1,7 @@
 ---
 title: "ME — 关于我的人生与个人上下文"
 version: "2.0"
-last_updated: "2026-12-25"
+last_updated: "2026-12-27"
 language: "zh-CN"
 ---
 
@@ -16,11 +16,11 @@ language: "zh-CN"
 - 名字：网络账号常用 `shenxianovo`；在武汉大学动漫协会的圈名（CN）是 `-QuQ-`。来历见 [life.md](me/life.md#名字)。
 - 湖北恩施人。
 - 2023 年 9 月进武汉大学水利水电专业，大一下转到计算机学院，现在读人工智能专业，预计 2027 年 6 月毕业。
-- 2026 年 11 月：在读本科，月底结束上海的实习回学校做毕设（Orisumi）和个人项目。毕业后直接工作，不读研。
+- 2026 年 12 月：在读本科，已结束上海的实习；2027 年 1 月起受师兄邀请去北京一个小团队实习几个月，同时推进毕设（Orisumi）和个人项目。毕业后直接工作，不读研。
 - 想做的方向：软件工程、后端、AI 基础设施、研发效能、可观测性，还有人和 Agent 怎么协作。
 - 对团队的期待：不只想在既定流程里自主完成工作，也希望能参与技术决策、改进工程流程；看重决策权和结果责任是否匹配，以及团队的「组织可塑性」，不以公司规模判断（见 [future.md](me/future.md#工作)）。
 - 语言：中文；英语 CET-6 602 分；日语 JLPT N2，一直在练口语。
-- 链接：[GitHub](https://github.com/shenxianovo) · [个人网站](https://home.pwq.cat) · [Orisumi](https://github.com/shenxianovo/Orisumi) · [formal-models](https://github.com/shenxianovo/formal-models)（意图识别和软件工程信息的形式化模型）
+- 链接：[GitHub](https://github.com/shenxianovo) · [个人网站](https://home.pwq.cat) · [在线简历](https://home.pwq.cat/about/resume) · [Orisumi](https://github.com/shenxianovo/Orisumi) · [OrchardScreen](https://github.com/shenxianovo/OrchardScreen) · [Catnet](https://pwq.cat) · [formal-models](https://github.com/shenxianovo/formal-models)（意图识别和软件工程信息的形式化模型）
 
 写社团文档、做软件、琢磨 Agent，我在意的都是同一件事：别让后来的人从零开始（见 [how-i-work.md](me/how-i-work.md)）。
 
@@ -32,16 +32,18 @@ language: "zh-CN"
 
 ## 索引
 
+想快速了解我做过什么工程和怎么工作，先看 [internships.md](me/experience/internships.md)、[coding.md](me/experience/coding.md)、[orisumi.md](me/experience/orisumi.md)、[how-i-work.md](me/how-i-work.md) 和 [future.md](me/future.md)。
+
 经历，大致按时间：
 
 - [enshi-highschool.md](me/experience/enshi-highschool.md)：恩施长大，小学的电脑、Flash 和钢琴，高中用 MP3 听网课自学。
 - [2023-summer.md](me/experience/2023-summer.md)：高考后的第一台电脑，从 51 单片机开始学编程。
 - [whu.md](me/experience/whu.md)：进武大，转专业，对大学教学的看法，自学和翘课。
-- [coding.md](me/experience/coding.md)：命令行和三台服务器，C# 和《软件构造基础》，用 AI 写代码的三次变化。
+- [coding.md](me/experience/coding.md)：命令行、服务器与 Catnet，C# 和《软件构造基础》，用 AI 写代码的三次变化，以及顺手折腾的小工具。
 - [whudays.md](me/experience/whudays.md)：武汉大学动漫协会，从演音部长到社长，晚会职责的重新划分、文档交接与管理反思；相关原始资料在 [WHUDAYS-HQ](https://github.com/WHUDAYS/WHUDAYS-HQ)。
 - [openwhu.md](me/experience/openwhu.md)：从给 OpenWHU 交课程资料到当上 Owner。
 - [internships.md](me/experience/internships.md)：网易云音乐、哔哩哔哩「花生」、字节跳动 Seed MaaS（原 ModelHub）。
-- [orisumi.md](me/experience/orisumi.md)：Orisumi 从记录电脑活动到数字化整个人，还有这份 ME.md 的由来。
+- [orisumi.md](me/experience/orisumi.md)：Orisumi 从记录电脑活动到个人事实库的思路转向、愿景与实际闭环，还有这份 ME.md 的由来。
 
 其他：
 
